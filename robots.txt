@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+
+# Rastreador específico de Google AdSense
+User-agent: Mediapartners-Google
+Allow: /
+
+Sitemap: https://paquita-web.github.io/SolarParaHogar/sitemap.xml

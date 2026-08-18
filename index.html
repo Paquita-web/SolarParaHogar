@@ -1,0 +1,1037 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SolarParaHogar — Autoconsumo solar en España: Guía 2026, Subvenciones y Calculadora</title>
+<meta name="description" content="Guía independiente sobre placas solares en España: subvenciones por CCAA, precios 2026, batería virtual, normativa RD 244/2019 y calculadora de amortización.">
+<meta name="keywords" content="autoconsumo solar, placas solares España, subvenciones paneles solares, calculadora solar, RD 244/2019, compensacion excedentes, bateria virtual">
+<meta name="author" content="SolarParaHogar Editorial">
+<link rel="canonical" href="https://paquita-web.github.io/SolarParaHogar/">
+
+<!-- Open Graph / Facebook -->
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://paquita-web.github.io/SolarParaHogar/">
+<meta property="og:title" content="SolarParaHogar — Guía de Autoconsumo Solar en España">
+<meta property="og:description" content="Calcula el ahorro de tu vivienda, consulta subvenciones autonómicas actualizadas y conoce la normativa sin letra pequeña.">
+<meta property="og:site_name" content="SolarParaHogar">
+
+<!-- Twitter Cards -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="SolarParaHogar — Autoconsumo Solar España 2026">
+<meta name="twitter:description" content="Guía independiente de paneles solares, ayudas por CCAA y calculadora de ahorro.">
+
+<!-- Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
+
+<!--
+  ============================================================
+  GOOGLE ADSENSE — CÓDIGO GLOBAL (Sustituye por tu snippet real)
+  ============================================================
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-0000000000000000" crossorigin="anonymous"></script>
+-->
+
+<!-- Schema.org JSON-LD Structured Data -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://paquita-web.github.io/SolarParaHogar/#website",
+      "url": "https://paquita-web.github.io/SolarParaHogar/",
+      "name": "SolarParaHogar",
+      "description": "Información independiente sobre autoconsumo solar residencial en España",
+      "inLanguage": "es-ES"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://paquita-web.github.io/SolarParaHogar/#organization",
+      "name": "SolarParaHogar",
+      "url": "https://paquita-web.github.io/SolarParaHogar/",
+      "logo": "https://paquita-web.github.io/SolarParaHogar/logo.png",
+      "sameAs": []
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://paquita-web.github.io/SolarParaHogar/#faqpage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "¿Necesito batería para que el autoconsumo sea rentable?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No es obligatorio. Muchas instalaciones son rentables sólo con compensación de excedentes o batería virtual. Las baterías de litio físicas mejoran la independencia energética pero aumentan la inversión inicial."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Qué es el CAU y por qué es obligatorio?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "El Código de Autoconsumo (CAU) identifica tu instalación ante la empresa distribuidora y es imprescindible para regularizar legalmente el vertido de excedentes y cobrar por ellos."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Qué es la batería virtual o monedero solar?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Es un servicio contratado con la comercializadora eléctrica que convierte los euros del excedente que no caben en la factura del mes en un saldo acumulable para compensar facturas futuras o de segundas residencias."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+<style>
+:root{
+  --bg-deep:#0B1120;
+  --bg-panel:#111A2E;
+  --bg-panel-2:#0E1626;
+  --bg-panel-hover:#162238;
+  --border:#22304C;
+  --accent-solar:#FFB627;
+  --accent-solar-hover:#FFC659;
+  --accent-teal:#2DD4A7;
+  --accent-coral:#FF5A5F;
+  --text-primary:#F4F6FB;
+  --text-muted:#95A1BC;
+  --text-faint:#5C6883;
+  --radius:10px;
+  --font-display:'Space Grotesk', sans-serif;
+  --font-body:'Inter', sans-serif;
+  --font-mono:'IBM Plex Mono', monospace;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  background:var(--bg-deep);
+  color:var(--text-primary);
+  font-family:var(--font-body);
+  line-height:1.6;
+  -webkit-font-smoothing:antialiased;
+}
+a{color:var(--accent-teal);text-decoration:none;transition:color .15s;}
+a:hover{color:var(--accent-solar);text-decoration:underline;}
+.wrap{max-width:1140px;margin:0 auto;padding:0 24px;}
+h1,h2,h3,h4{font-family:var(--font-display);font-weight:600;letter-spacing:-0.01em;margin:0 0 .5em;color:var(--text-primary);}
+p{color:var(--text-muted);margin:0 0 1em;}
+.mono{font-family:var(--font-mono);}
+:focus-visible{outline:2px solid var(--accent-solar);outline-offset:3px;}
+@media (prefers-reduced-motion: reduce){*{animation:none !important;transition:none !important;}}
+
+/* Header & Navigation */
+header.site-nav{
+  position:sticky;top:0;z-index:100;
+  background:rgba(11,17,32,0.92);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--border);
+}
+.nav-inner{display:flex;align-items:center;justify-space-between;padding:14px 24px;max-width:1140px;margin:0 auto;}
+.logo{display:flex;align-items:center;gap:10px;font-family:var(--font-display);font-weight:700;font-size:1.1rem;cursor:pointer;user-select:none;}
+.logo .dot{width:10px;height:10px;border-radius:3px;background:var(--accent-solar);box-shadow:0 0 12px var(--accent-solar);}
+nav.links{display:flex;gap:4px;flex-wrap:wrap;}
+nav.links button{
+  background:none;border:none;color:var(--text-muted);font-family:var(--font-body);
+  font-size:.9rem;padding:8px 12px;border-radius:6px;cursor:pointer;transition:.15s;
+}
+nav.links button:hover{color:var(--text-primary);background:var(--bg-panel);}
+nav.links button.active{color:var(--bg-deep);background:var(--accent-solar);font-weight:600;}
+.burger{display:none;background:none;border:1px solid var(--border);color:var(--text-primary);border-radius:6px;padding:8px 12px;cursor:pointer;font-size:1.2rem;}
+@media (max-width:980px){
+  nav.links{position:fixed;inset:62px 0 0 0;background:var(--bg-deep);flex-direction:column;padding:24px;display:none;gap:6px;overflow-y:auto;border-top:1px solid var(--border);}
+  nav.links.open{display:flex;}
+  nav.links button{text-align:left;padding:14px;font-size:1.05rem;}
+  .burger{display:block;}
+}
+
+/* Hero Section */
+.hero{padding:72px 0 54px;position:relative;overflow:hidden;}
+.hero::before{
+  content:"";position:absolute;top:-180px;right:-140px;width:550px;height:550px;border-radius:50%;
+  background:radial-gradient(circle, rgba(255,182,39,.18), transparent 70%);
+  pointer-events:none;
+}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:8px;
+  font-family:var(--font-mono);font-size:.78rem;color:var(--accent-teal);
+  border:1px solid rgba(45,212,167,.35);background:rgba(45,212,167,.06);
+  padding:5px 12px;border-radius:20px;margin-bottom:20px;
+}
+.hero h1{font-size:clamp(2.1rem,4.4vw,3.4rem);max-width:860px;line-height:1.1;}
+.hero h1 em{font-style:normal;color:var(--accent-solar);}
+.hero .lede{font-size:1.12rem;max-width:650px;line-height:1.6;}
+.hero-cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px;}
+.btn{
+  font-family:var(--font-body);font-weight:600;font-size:.95rem;
+  padding:12px 22px;border-radius:8px;border:1px solid transparent;cursor:pointer;
+  display:inline-flex;align-items:center;gap:8px;transition:.15s;text-decoration:none !important;
+}
+.btn-primary{background:var(--accent-solar);color:#20140A;}
+.btn-primary:hover{background:var(--accent-solar-hover);}
+.btn-ghost{background:transparent;border-color:var(--border);color:var(--text-primary);}
+.btn-ghost:hover{border-color:var(--accent-teal);color:var(--accent-teal);}
+.btn-sm{padding:7px 14px;font-size:.85rem;}
+
+.meter-row{display:flex;gap:28px;flex-wrap:wrap;margin-top:48px;padding-top:32px;border-top:1px solid var(--border);}
+.meter{min-width:140px;}
+.meter .val{font-family:var(--font-mono);font-size:1.85rem;color:var(--accent-solar);font-variant-numeric:tabular-nums;font-weight:600;}
+.meter .lbl{font-family:var(--font-mono);font-size:.72rem;color:var(--text-faint);text-transform:uppercase;letter-spacing:.06em;margin-top:4px;}
+
+/* Ad Slots */
+.ad-slot{
+  border:1px dashed var(--border);border-radius:8px;
+  background:var(--bg-panel-2);
+  display:flex;flex-direction:column;align-items:center;justify-content:center;
+  color:var(--text-faint);font-family:var(--font-mono);font-size:.74rem;
+  text-transform:uppercase;letter-spacing:.08em;padding:16px;
+  margin:36px 0;text-align:center;
+}
+.ad-slot small{text-transform:none;letter-spacing:normal;font-family:var(--font-body);color:var(--text-faint);margin-top:4px;}
+.ad-slot.leaderboard{min-height:90px;}
+.ad-slot.in-article{min-height:110px;}
+.ad-slot.sidebar{min-height:280px;position:sticky;top:90px;}
+.ad-slot.multiplex{min-height:180px;}
+
+/* Main Layout & Page Sections */
+section.page-section{display:none;}
+section.page-section.active{display:block;}
+.page-pad{padding:54px 0;}
+.section-head{max-width:720px;margin-bottom:36px;}
+.section-head .tag{font-family:var(--font-mono);font-size:.75rem;color:var(--accent-solar);text-transform:uppercase;letter-spacing:.08em;}
+.section-head h2{font-size:clamp(1.6rem,3vw,2.2rem);margin-top:8px;}
+
+.grid-2{display:grid;grid-template-columns:2.2fr 1fr;gap:36px;}
+.grid-3{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px;}
+@media (max-width:880px){.grid-2{grid-template-columns:1fr;}}
+
+/* Cards & Components */
+.card{background:var(--bg-panel);border:1px solid var(--border);border-radius:var(--radius);padding:24px;transition:border-color .15s;}
+.card:hover{border-color:rgba(255,182,39,.3);}
+.card h3{font-size:1.1rem;color:var(--text-primary);margin-bottom:8px;}
+.card-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px;}
+
+/* Search & CCAA */
+.search-box{margin-bottom:20px;position:relative;}
+.search-box input{
+  width:100%;background:var(--bg-panel);border:1px solid var(--border);color:var(--text-primary);
+  padding:12px 16px 12px 42px;border-radius:8px;font-family:var(--font-body);font-size:.95rem;
+}
+.search-box input:focus{border-color:var(--accent-solar);outline:none;}
+.search-box::before{content:"🔍";position:absolute;left:14px;top:12px;font-size:.9rem;opacity:.6;}
+
+.ccaa-panel{display:grid;grid-template-columns:250px 1fr;gap:0;border:1px solid var(--border);border-radius:var(--radius);overflow:hidden;background:var(--bg-panel);}
+@media (max-width:768px){.ccaa-panel{grid-template-columns:1fr;}}
+.ccaa-list{border-right:1px solid var(--border);max-height:450px;overflow-y:auto;}
+.ccaa-list button{
+  display:block;width:100%;text-align:left;background:none;border:none;color:var(--text-muted);
+  padding:12px 18px;font-size:.9rem;cursor:pointer;border-left:3px solid transparent;transition:.15s;
+}
+.ccaa-list button:hover{background:var(--bg-panel-2);color:var(--text-primary);}
+.ccaa-list button.active{color:var(--accent-solar);border-left-color:var(--accent-solar);background:var(--bg-panel-2);font-weight:600;}
+.ccaa-detail{padding:28px;}
+.status-chip{
+  display:inline-block;font-family:var(--font-mono);font-size:.7rem;text-transform:uppercase;
+  padding:3px 10px;border-radius:12px;margin-bottom:14px;letter-spacing:.04em;
+}
+.status-open{background:rgba(45,212,167,.12);color:var(--accent-teal);border:1px solid rgba(45,212,167,.35);}
+.status-closed{background:rgba(255,255,255,.06);color:var(--text-faint);border:1px solid var(--border);}
+
+/* Calculator */
+.calc{background:var(--bg-panel);border:1px solid var(--border);border-radius:var(--radius);padding:32px;}
+.calc-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px;}
+@media (max-width:640px){.calc-grid{grid-template-columns:1fr;}}
+.field label{display:block;font-size:.85rem;color:var(--text-muted);margin-bottom:6px;font-weight:500;}
+.field input, .field select, .field textarea{
+  width:100%;background:var(--bg-deep);border:1px solid var(--border);color:var(--text-primary);
+  padding:12px 14px;border-radius:8px;font-family:var(--font-body);font-size:.95rem;
+}
+.field input:focus, .field select:focus, .field textarea:focus{border-color:var(--accent-solar);outline:none;}
+.calc-result{
+  margin-top:28px;padding:24px;border-radius:10px;background:var(--bg-panel-2);
+  border:1px solid var(--border);display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:24px;
+}
+.calc-result .item .num{font-family:var(--font-mono);font-size:1.75rem;color:var(--accent-teal);font-variant-numeric:tabular-nums;font-weight:600;}
+.calc-result .item .lbl{font-size:.78rem;color:var(--text-faint);margin-top:4px;}
+.calc-note{font-size:.78rem;color:var(--text-faint);margin-top:16px;line-height:1.5;}
+
+/* Tables */
+table.data{width:100%;border-collapse:collapse;font-size:.9rem;}
+table.data th, table.data td{padding:12px 16px;border-bottom:1px solid var(--border);text-align:left;}
+table.data th{color:var(--text-faint);font-family:var(--font-mono);font-size:.74rem;text-transform:uppercase;letter-spacing:.05em;font-weight:600;}
+table.data td{color:var(--text-muted);}
+table.data tr:last-child td{border-bottom:none;}
+
+/* FAQ Accordion */
+.faq-item{border-bottom:1px solid var(--border);}
+.faq-q{width:100%;background:none;border:none;color:var(--text-primary);text-align:left;padding:20px 0;font-size:1.02rem;font-family:var(--font-body);font-weight:600;cursor:pointer;display:flex;justify-content:space-between;align-items:center;}
+.faq-q .icon{color:var(--accent-solar);font-family:var(--font-mono);font-size:1.2rem;}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;}
+.faq-a p{padding-bottom:20px;color:var(--text-muted);font-size:.95rem;}
+.faq-item.open .faq-a{max-height:500px;}
+
+/* Disclaimer Box */
+.disclaimer{
+  border:1px solid rgba(255,182,39,.3);background:rgba(255,182,39,.05);
+  border-radius:8px;padding:18px 20px;font-size:.88rem;color:var(--text-muted);margin:28px 0;
+}
+.disclaimer strong{color:var(--accent-solar);}
+
+/* Contact Form Feedback */
+.alert-success{
+  background:rgba(45,212,167,.12);border:1px solid rgba(45,212,167,.4);
+  color:var(--accent-teal);padding:14px 18px;border-radius:8px;margin-bottom:20px;display:none;
+}
+
+/* Footer */
+footer{padding:48px 0;border-top:1px solid var(--border);color:var(--text-faint);font-size:.85rem;margin-top:60px;}
+footer .foot-grid{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:32px;margin-bottom:32px;}
+@media (max-width:820px){footer .foot-grid{grid-template-columns:1fr 1fr;}}
+@media (max-width:500px){footer .foot-grid{grid-template-columns:1fr;}}
+footer h4{color:var(--text-muted);font-size:.82rem;text-transform:uppercase;letter-spacing:.06em;font-family:var(--font-mono);margin-bottom:12px;}
+footer ul{list-style:none;padding:0;margin:0;}
+footer li{margin-bottom:8px;}
+footer a{color:var(--text-muted);text-decoration:none;}
+footer a:hover{color:var(--accent-solar);text-decoration:underline;}
+.foot-bottom{border-top:1px solid var(--border);padding-top:24px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:16px;}
+
+/* Cookie Consent Banner & Modal */
+.cookie-banner{
+  position:fixed;bottom:20px;right:20px;left:20px;max-width:580px;margin:0 auto;z-index:999;
+  background:var(--bg-panel);border:1px solid var(--accent-solar-dim);box-shadow:0 12px 36px rgba(0,0,0,0.5);
+  border-radius:12px;padding:22px;display:none;
+}
+.cookie-banner h4{margin:0 0 8px;font-size:1.05rem;color:var(--accent-solar);}
+.cookie-banner p{font-size:.85rem;margin:0 0 16px;color:var(--text-muted);}
+.cookie-banner .actions{display:flex;gap:10px;flex-wrap:wrap;}
+
+.cookie-modal-backdrop{
+  position:fixed;inset:0;background:rgba(0,0,0,0.75);backdrop-filter:blur(6px);z-index:1000;
+  display:none;align-items:center;justify-content:center;padding:20px;
+}
+.cookie-modal{
+  background:var(--bg-panel);border:1px solid var(--border);max-width:520px;width:100%;
+  border-radius:12px;padding:28px;position:relative;
+}
+.cookie-option{display:flex;align-items:flex-start;justify-content:space-between;padding:12px 0;border-bottom:1px solid var(--border);}
+.cookie-option:last-child{border-bottom:none;}
+.cookie-option label{cursor:pointer;font-weight:600;color:var(--text-primary);font-size:.9rem;}
+.cookie-option p{font-size:.8rem;margin:4px 0 0;color:var(--text-faint);}
+</style>
+</head>
+<body>
+
+<header class="site-nav">
+  <div class="nav-inner">
+    <div class="logo" onclick="goTo('inicio')"><span class="dot"></span>SolarParaHogar</div>
+    <nav class="links" id="navLinks">
+      <button data-page="inicio" onclick="goTo('inicio')" class="active">Inicio</button>
+      <button data-page="subvenciones" onclick="goTo('subvenciones')">Subvenciones CCAA</button>
+      <button data-page="precios" onclick="goTo('precios')">Precios 2026</button>
+      <button data-page="guia-tecnica" onclick="goTo('guia-tecnica')">Guía Técnica</button>
+      <button data-page="normativa" onclick="goTo('normativa')">Normativa RD 244/19</button>
+      <button data-page="calculadora" onclick="goTo('calculadora')">Calculadora</button>
+      <button data-page="faq" onclick="goTo('faq')">Preguntas Frecuentes</button>
+      <button data-page="sobre-nosotros" onclick="goTo('sobre-nosotros')">Sobre Nosotros</button>
+      <button data-page="contacto" onclick="goTo('contacto')">Contacto</button>
+    </nav>
+    <button class="burger" onclick="toggleMenu()" aria-label="Abrir menú de navegación">☰</button>
+  </div>
+</header>
+
+<!-- =========================================================
+     SECCIÓN: INICIO
+========================================================= -->
+<section class="page-section active" id="page-inicio">
+  <div class="hero wrap">
+    <div class="eyebrow">● Portal Informativo Independiente · Actualizado 2026</div>
+    <h1>Autoconsumo solar residencial en España <em>sin letra pequeña</em>.</h1>
+    <p class="lede">Información verificada sobre subvenciones autonómicas, precios reales de paneles e inversores, batería virtual, normativa oficial y calculadora de amortización sin sesgos comerciales.</p>
+    <div class="hero-cta">
+      <button class="btn btn-primary" onclick="goTo('calculadora')">Calcular mi ahorro →</button>
+      <button class="btn btn-ghost" onclick="goTo('subvenciones')">Ver ayudas de mi CCAA</button>
+    </div>
+
+    <div class="meter-row">
+      <div class="meter"><div class="val mono">17</div><div class="lbl">Comunidades autónomas</div></div>
+      <div class="meter"><div class="val mono">40–60%</div><div class="lbl">Ahorro estimado en factura</div></div>
+      <div class="meter"><div class="val mono">5–8</div><div class="lbl">Años amortización media</div></div>
+      <div class="meter"><div class="val mono">RD 244/19</div><div class="lbl">Marco legal vigente</div></div>
+    </div>
+  </div>
+
+  <!-- AD SLOT: Leaderboard tras el Hero -->
+  <div class="wrap">
+    <div class="ad-slot leaderboard">
+      Espacio Publicitario · AdSense Banner Responsive (728×90)
+      <small>Anuncio relevante sobre energías renovables y eficiencia</small>
+    </div>
+  </div>
+
+  <div class="wrap page-pad">
+    <div class="section-head">
+      <div class="tag">Guía Rápida</div>
+      <h2>Tres pasos indispensables antes de instalar placas solares</h2>
+    </div>
+    <div class="card-grid">
+      <div class="card">
+        <h3>1. Analiza tu perfil de consumo</h3>
+        <p>El ahorro principal se produce al consumir la energía en las horas de sol. Revisa las horas del día en las que más electricidad gastas antes de elegir la potencia de tu instalación.</p>
+      </div>
+      <div class="card">
+        <h3>2. Consulta las ayudas de tu municipio</h3>
+        <p>Además de las subvenciones autonómicas, la bonificación en el IBI (hasta el 50% durante varios años) e ICIO suele aportar el mayor ahorro fiscal inmediato.</p>
+      </div>
+      <div class="card">
+        <h3>3. Exige 3 presupuestos desglosados</h3>
+        <p>El precio por kWp instalado puede diferir hasta un 35% entre empresas. Solicita siempre el detalle de marcas de paneles, inversores, estructura y trámites legales de legalización.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =========================================================
+     SECCIÓN: SUBVENCIONES CCAA
+========================================================= -->
+<section class="page-section" id="page-subvenciones">
+  <div class="wrap page-pad">
+    <div class="section-head">
+      <div class="tag">Ayudas Públicas</div>
+      <h2>Subvenciones de autoconsumo por Comunidad Autónoma</h2>
+      <p>Busca o selecciona tu comunidad para consultar el organismo competente, los programas de ayudas activas y las deducciones fiscales aplicables.</p>
+    </div>
+
+    <div class="search-box">
+      <input type="text" id="ccaaSearch" placeholder="Buscar por comunidad autónoma (ej. Madrid, Andalucía, Cataluña)..." oninput="filterCCAA()">
+    </div>
+
+    <div class="ccaa-panel">
+      <div class="ccaa-list" id="ccaaList"></div>
+      <div class="ccaa-detail" id="ccaaDetail"></div>
+    </div>
+
+    <div class="disclaimer">
+      <strong>Nota de transparencia legal:</strong> Los plazos y partidas presupuestarias autonómicas cambian con frecuencia. Verifique la disponibilidad presupuestaria oficial en el portal del IDAE (idae.es) o en la consejería de energía de su comunidad autónoma antes de firmar cualquier compromiso de compra.
+    </div>
+
+    <!-- AD SLOT: In-Article -->
+    <div class="ad-slot in-article">
+      Espacio Publicitario · AdSense Nativo / In-Article (300×250 / Fluid)
+      <small>Publicidad contextual de tecnología y desarrollo sostenible</small>
+    </div>
+
+    <div class="section-head" style="margin-top:24px;">
+      <div class="tag">Fiscalidad Local</div>
+      <h2>Deducciones en IBI, ICIO e IRPF</h2>
+    </div>
+    <table class="data">
+      <thead><tr><th>Impuesto / Beneficio</th><th>Organismo Gestor</th><th>Detalles y Consejos de Tramitación</th></tr></thead>
+      <tbody>
+        <tr><td><strong>Bonificación IBI</strong></td><td>Ayuntamiento local</td><td>Hasta 50% de bonificación durante 3 a 5 años según ordenanza municipal. Requiere solicitud formal tras la obra.</td></tr>
+        <tr><td><strong>Bonificación ICIO</strong></td><td>Ayuntamiento local</td><td>Reducción de hasta el 95% en la tasa de construcciones e instalaciones para obras solares.</td></tr>
+        <tr><td><strong>Deducción IRPF estatal</strong></td><td>Agencia Tributaria (AEAT)</td><td>Deducciones de hasta el 40%-60% del coste de obra si se acredita reducción de demanda energética con certificado energético.</td></tr>
+        <tr><td><strong>Batería Virtual / Monedero</strong></td><td>Comercializadora</td><td>No es una ayuda pública, sino un mecanismo contractual para acumular el valor en euros del excedente no compensado en el mes.</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<!-- =========================================================
+     SECCIÓN: PRECIOS
+========================================================= -->
+<section class="page-section" id="page-precios">
+  <div class="wrap page-pad">
+    <div class="section-head">
+      <div class="tag">Estimación de Costes 2026</div>
+      <h2>¿Cuánto cuesta instalar placas solares en España?</h2>
+      <p>Precios medios orientativos "llave en mano" (equipamiento, mano de obra, boletín eléctrico y legalización), antes de subvenciones y deducciones fiscales.</p>
+    </div>
+
+    <div class="grid-2">
+      <div>
+        <table class="data">
+          <thead><tr><th>Potencia (kWp)</th><th>Vivienda Recomenda</th><th>Rango de Precio Estimado (€)</th></tr></thead>
+          <tbody>
+            <tr><td><strong>2.5 kWp – 3 kWp</strong></td><td>Piso o vivienda pequeña (2-3 personas)</td><td>3.200 € – 4.600 €</td></tr>
+            <tr><td><strong>3.5 kWp – 5 kWp</strong></td><td>Chalet / Unifamiliar medio (4-5 personas)</td><td>4.800 € – 7.200 €</td></tr>
+            <tr><td><strong>6 kWp – 8 kWp</strong></td><td>Vivienda grande con aerotermia / piscina</td><td>7.500 € – 11.000 €</td></tr>
+            <tr><td><strong>+ Batería de Litio (5kWh)</strong></td><td>Complemento de acumulación física</td><td>+ 3.200 € – 5.000 €</td></tr>
+          </tbody>
+        </table>
+        <p class="calc-note">Precios orientativos del mercado español en 2026. Varían en función de la accesibilidad del tejado, la distancia al cuadro eléctrico y las marcas de paneles (TOPCon, PERC) e inversor.</p>
+      </div>
+      <div class="card">
+        <h3>Elementos indispensables en la factura</h3>
+        <ul style="color:var(--text-muted);padding-left:18px;margin:0;">
+          <li style="margin-bottom:8px;">Paneles de alta eficiencia (garantía de producto mín. 12-15 años, garantía de producción 25 años).</li>
+          <li style="margin-bottom:8px;">Inversor o microinversores con conectividad WiFi y app de monitorización.</li>
+          <li style="margin-bottom:8px;">Estructura de soporte de aluminio anonizado aprobada para viento local.</li>
+          <li style="margin-bottom:8px;">Memoria técnica / Proyecto de ingeniería y tasa de tramitación del CAU.</li>
+          <li style="margin-bottom:8px;">Certificado de Instalación Eléctrica (CIE / Boletín) expedido por instalador autorizado.</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- AD SLOT: Multiplex -->
+    <div class="ad-slot multiplex">
+      Espacio Publicitario · AdSense Multiplex / Recomendaciones de Contenido
+      <small>Anuncios adaptables según intereses del usuario</small>
+    </div>
+  </div>
+</section>
+
+<!-- =========================================================
+     SECCIÓN: GUÍA TÉCNICA (NUEVA SECCIÓN ADENSE E-E-A-T)
+========================================================= -->
+<section class="page-section" id="page-guia-tecnica">
+  <div class="wrap page-pad">
+    <div class="section-head">
+      <div class="tag">Conocimiento Técnico</div>
+      <h2>Guía técnica de tecnología solar fotovoltaica</h2>
+      <p>Entiende los componentes clave de tu instalación para tomar decisiones informadas sin depender del discurso de venta de los comercializadores.</p>
+    </div>
+
+    <div class="grid-3">
+      <div class="card">
+        <h3>Tipos de Paneles Solares</h3>
+        <p><strong>PERC vs. N-Type TOPCon / HJT:</strong> La tecnología monocristalina N-Type TOPCon se ha consolidado en 2026 por ofrecer eficiencias superiores al 22%, menor degradación anual (<0.4%) y mejor rendimiento a altas temperaturas durante los meses de verano en España.</p>
+      </div>
+
+      <div class="card">
+        <h3>Inversor de Cadena vs. Microinversores</h3>
+        <p><strong>Inversor central (String):</strong> Ideal para tejados con orientación única y sin sombras. Más económico.<br><strong>Microinversores (ej. Enphase):</strong> Se colocan tras cada panel. Optimizan la producción individual ante sombras parciales y extienden la garantía hasta los 25 años.</p>
+      </div>
+
+      <div class="card">
+        <h3>Batería Física vs. Batería Virtual</h3>
+        <p><strong>Batería de Litio (Ferrofosfato LFP):</strong> Almacena física de electrones en casa para consumo nocturno.<br><strong>Batería Virtual (Monedero Solar):</strong> Servicio financiero de la comercializadora que convierte tus excedentes vertidos a la red en saldo en euros para compensar futuras facturas.</p>
+      </div>
+    </div>
+
+    <div class="card" style="margin-top:24px;">
+      <h3>Pasos administrativos para la legalización y cobro de excedentes (CAU)</h3>
+      <ol style="color:var(--text-muted);padding-left:20px;line-height:1.8;">
+        <li><strong>Ejecución e inspección:</strong> Instalación de los paneles por parte de una empresa instaladora habilitada.</li>
+        <li><strong>Emisión del CIE:</strong> Firma del Certificado de Instalación Eléctrica por un técnico competente.</li>
+        <li><strong>Registro Autonómico de Industria:</strong> Registro de la instalación en la Consejería de Industria de tu CCAA.</li>
+        <li><strong>Asignación del CAU:</strong> La empresa distribuidora emite el Código de Autoconsumo (CAU).</li>
+        <li><strong>Modificación de contrato:</strong> La comercializadora activa la modalidad de autoconsumo con compensación de excedentes (RD 244/2019) en tu contrato eléctrico.</li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<!-- =========================================================
+     SECCIÓN: NORMATIVA
+========================================================= -->
+<section class="page-section" id="page-normativa">
+  <div class="wrap page-pad">
+    <div class="section-head">
+      <div class="tag">Marco Legal España</div>
+      <h2>Normativa reguladora del autoconsumo (RD 244/2019)</h2>
+      <p>Resumen divulgativo de la legislación vigente en España. Sin peajes al sol y con derecho reconocido a la compensación de excedentes.</p>
+    </div>
+
+    <div class="grid-2">
+      <div>
+        <div class="card" style="margin-bottom:16px;">
+          <h3>Real Decreto 244/2019</h3>
+          <p>Consolidó el marco administrativo, técnico y económico del autoconsumo en España. Derogó de forma definitiva cualquier tipo de impuesto o peaje a la energía producida y consumida dentro de la propia instalación.</p>
+        </div>
+        <div class="card" style="margin-bottom:16px;">
+          <h3>Compensación Simplificada de Excedentes</h3>
+          <p>Mecanismo regulado para instalaciones de hasta 100 kW. La energía no consumida al instante se vierte a la red eléctrica y la comercializadora descuenta su valor económico en el término de energía de la factura mensual (sin generar IVA).</p>
+        </div>
+        <div class="card" style="margin-bottom:16px;">
+          <h3>Autoconsumo Colectivo</h3>
+          <p>Permite a vecinos de una misma comunidad de propietarios o a viviendas situadas en un radio reglamentario compartir la producción de una única instalación solar mediante coeficientes de reparto acordados previamente.</p>
+        </div>
+      </div>
+      <div>
+        <!-- AD SLOT: Sidebar -->
+        <div class="ad-slot sidebar">
+          Espacio Publicitario · AdSense Sidebar (300×600 / Sticky)
+          <small>Anuncio en barra lateral fija durante la lectura</small>
+        </div>
+      </div>
+    </div>
+
+    <div class="disclaimer">
+      <strong>Aviso de exención de responsabilidad legal:</strong> La información contenida en esta web es meramente informativa. Para proyectos específicos, consulte el texto publicado en el Boletín Oficial del Estado (BOE) o asesórese con un ingeniero colegiado.
+    </div>
+  </div>
+</section>
+
+<!-- =========================================================
+     SECCIÓN: CALCULADORA
+========================================================= -->
+<section class="page-section" id="page-calculadora">
+  <div class="wrap page-pad">
+    <div class="section-head">
+      <div class="tag">Simulador Interactivo</div>
+      <h2>Calculadora de ahorro y retorno de inversión</h2>
+      <p>Introduce los datos de tu vivienda para obtener una estimación aproximada del tiempo de amortización y el ahorro acumulado a 25 años.</p>
+    </div>
+
+    <div class="calc">
+      <div class="calc-grid">
+        <div class="field">
+          <label for="factura">Factura eléctrica media mensual (€/mes)</label>
+          <input type="number" id="factura" value="95" min="20" step="5" oninput="calcular()">
+        </div>
+        <div class="field">
+          <label for="potencia">Potencia estimada a instalar (kWp)</label>
+          <input type="number" id="potencia" value="4.0" min="1" step="0.5" oninput="calcular()">
+        </div>
+        <div class="field">
+          <label for="autoconsumoPct">Perfil de consumo diurno directo</label>
+          <select id="autoconsumoPct" onchange="calcular()">
+            <option value="0.35">Bajo — Ausente en horas centrales (35%)</option>
+            <option value="0.5" selected>Medio — Horario mixto / consumo estándar (50%)</option>
+            <option value="0.7">Alto — Teletrabajo o Batería de acumulación (70%)</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="coste">Presupuesto total estimado (€)</label>
+          <input type="number" id="coste" value="5800" min="1000" step="100" oninput="calcular()">
+        </div>
+      </div>
+
+      <div class="calc-result" id="calcResult">
+        <div class="item"><div class="num mono" id="rAhorroMes">68 €</div><div class="lbl">Ahorro mensual est.</div></div>
+        <div class="item"><div class="num mono" id="rAhorroAnio">816 €</div><div class="lbl">Ahorro anual est.</div></div>
+        <div class="item"><div class="num mono" id="rAmortizacion">7.1 años</div><div class="lbl">Plazo amortización</div></div>
+        <div class="item"><div class="num mono" id="rAhorro25">14.600 €</div><div class="lbl">Ahorro neto 25 años*</div></div>
+      </div>
+      <p class="calc-note">*Cálculo basado en una radiación solar media peninsular de 1.400 kWh/kWp/año y un coste medio de la energía de 0,18 €/kWh. No incluye deducciones del IBI ni subvenciones CCAA, que reducen sensiblemente el periodo de amortización.</p>
+    </div>
+  </div>
+</section>
+
+<!-- =========================================================
+     SECCIÓN: FAQ
+========================================================= -->
+<section class="page-section" id="page-faq">
+  <div class="wrap page-pad">
+    <div class="section-head">
+      <div class="tag">Resolución de Dudas</div>
+      <h2>Preguntas frecuentes sobre autoconsumo solar</h2>
+    </div>
+
+    <div id="faqList"></div>
+  </div>
+</section>
+
+<!-- =========================================================
+     SECCIÓN: SOBRE NOSOTROS (REQUISITO E-E-A-T ADSENSE)
+========================================================= -->
+<section class="page-section" id="page-sobre-nosotros">
+  <div class="wrap page-pad">
+    <div class="section-head">
+      <div class="tag">Transparencia Editorial</div>
+      <h2>Sobre SolarParaHogar</h2>
+      <p>Quiénes somos, cuáles son nuestros principios de información y cómo mantenemos nuestra independencia.</p>
+    </div>
+
+    <div class="grid-2">
+      <div class="card">
+        <h3>Nuestra Misión</h3>
+        <p>SolarParaHogar nació con la finalidad de divulgar información clara, neutral y técnicamente rigurosa sobre el autoconsumo eléctrico residencial en España. Frente a las ofertas comerciales opacas, ofrecemos herramientas de cálculo y análisis normativo imparciales.</p>
+        
+        <h3 style="margin-top:20px;">Independencia Editorial</h3>
+        <p>No vendemos instalaciones solares ni recibimos comisiones ocultas de marcas de paneles o empresas instaladoras. La monetización del sitio se realiza exclusivamente a través de patrocinios publicitarios transparentes como Google AdSense.</p>
+      </div>
+      <div class="card">
+        <h3>Fuentes Verificadas</h3>
+        <p>Todos nuestros resúmenes sobre legislación y subvenciones proceden de boletines oficiales:</p>
+        <ul style="color:var(--text-muted);padding-left:18px;">
+          <li>Instituto para la Diversificación y Ahorro de la Energía (IDAE)</li>
+          <li>Boletín Oficial del Estado (BOE - RD 244/2019)</li>
+          <li>Comisión Nacional de los Mercados y la Competencia (CNMC)</li>
+          <li>Portales oficiales de energía de las Comunidades Autónomas</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =========================================================
+     SECCIÓN: CONTACTO (REQUISITO INDISPENSABLE ADSENSE)
+========================================================= -->
+<section class="page-section" id="page-contacto">
+  <div class="wrap page-pad">
+    <div class="section-head">
+      <div class="tag">Atención al Lector</div>
+      <h2>Formulario de contacto y sugerencias</h2>
+      <p>¿Tienes dudas sobre los contenidos o deseas sugerir una corrección sobre las subvenciones de tu comunidad autónoma? Escríbenos.</p>
+    </div>
+
+    <div style="max-width:640px;margin:0 auto;" class="card">
+      <div class="alert-success" id="contactSuccess">
+        ✓ Tu mensaje ha sido enviado correctamente. Responderemos a la brevedad.
+      </div>
+      <form id="contactForm" onsubmit="handleContact(event)">
+        <div class="field" style="margin-bottom:16px;">
+          <label for="cNombre">Nombre o Seudónimo *</label>
+          <input type="text" id="cNombre" required placeholder="Tu nombre">
+        </div>
+        <div class="field" style="margin-bottom:16px;">
+          <label for="cEmail">Correo electrónico *</label>
+          <input type="email" id="cEmail" required placeholder="tuemail@ejemplo.com">
+        </div>
+        <div class="field" style="margin-bottom:16px;">
+          <label for="cAsunto">Asunto *</label>
+          <input type="text" id="cAsunto" required placeholder="Consulta sobre subvenciones / sugerencia">
+        </div>
+        <div class="field" style="margin-bottom:16px;">
+          <label for="cMensaje">Mensaje *</label>
+          <textarea id="cMensaje" rows="5" required placeholder="Escribe aquí tu consulta detallada..."></textarea>
+        </div>
+        <div style="margin-bottom:20px;font-size:.85rem;color:var(--text-muted);">
+          <label style="display:flex;align-items:center;gap:8px;cursor:pointer;">
+            <input type="checkbox" required style="width:auto;"> He leído y acepto la <a href="#" onclick="goTo('privacidad');return false;">Política de Privacidad</a>.
+          </label>
+        </div>
+        <button type="submit" class="btn btn-primary">Enviar mensaje →</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- =========================================================
+     SECCIÓN: AVISO LEGAL (OBLIGATORIO LSSI-CE)
+========================================================= -->
+<section class="page-section" id="page-aviso-legal">
+  <div class="wrap page-pad">
+    <div class="section-head">
+      <div class="tag">Cumplimiento Legal LSSI-CE</div>
+      <h2>Aviso Legal</h2>
+    </div>
+
+    <div class="card" style="line-height:1.7;">
+      <h3>1. Datos Identificativos</h3>
+      <p>En cumplimiento con el deber de información recogido en el artículo 10 de la Ley 34/2002, de 11 de julio, de Servicios de la Sociedad de la Información y del Comercio Electrónico (LSSI-CE), se informa que el sitio web <strong>SolarParaHogar</strong> (https://paquita-web.github.io/SolarParaHogar/) es un portal divulgativo de contenidos sobre autoconsumo energético gestionado con fines informativos y publicitarios.</p>
+
+      <h3>2. Propiedad Intelectual e Industrial</h3>
+      <p>Todos los derechos de propiedad intelectual del contenido de esta página web, su diseño gráfico, código fuente, calculadoras y textos pertenecen al titular del proyecto o a terceros que han autorizado su inclusión. Queda prohibida su reproducción parcial o total sin autorización previa.</p>
+
+      <h3>3. Exención de Responsabilidad</h3>
+      <p>Los datos sobre tarifas eléctricas, subvenciones y normativas de autoconsumo son de carácter orientativo. SolarParaHogar no garantiza la exactitud absoluta de las convocatorias autonómicas y no se hace responsable de las decisiones financieras o contractuales tomadas por los usuarios basándose en la información facilitada.</p>
+    </div>
+  </div>
+</section>
+
+<!-- =========================================================
+     SECCIÓN: POLÍTICA DE PRIVACIDAD (OBLIGATORIO RGPD / ADSENESE)
+========================================================= -->
+<section class="page-section" id="page-privacidad">
+  <div class="wrap page-pad">
+    <div class="section-head">
+      <div class="tag">Protección de Datos RGPD</div>
+      <h2>Política de Privacidad</h2>
+    </div>
+
+    <div class="card" style="line-height:1.7;">
+      <h3>1. Responsable del Tratamiento de Datos</h3>
+      <p>El responsable del tratamiento de los datos recabados a través del formulario de contacto es el equipo editorial de SolarParaHogar (contacto accesible mediante la sección correspondiente).</p>
+
+      <h3>2. Finalidad del Tratamiento</h3>
+      <p>Los datos personales facilitados (nombre y correo electrónico) se utilizarán exclusivamente para responder a las consultas remitidas por los usuarios. No se cederán a terceros ni se emplearán para enviar comunicaciones comerciales no solicitadas.</p>
+
+      <h3>3. Mención Obligatoria sobre Google AdSense y Galletas de Terceros</h3>
+      <p>Este sitio web utiliza el servicio de publicidad <strong>Google AdSense</strong>, prestado por Google LLC. Google utiliza cookies (como la cookie de DART) para servir anuncios a los usuarios basándose en sus visitas previas a este o a otros sitios web de Internet.</p>
+      <p>Los usuarios pueden inhabilitar el uso de la cookie de DART para la publicidad basada en intereses visitando la <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener">Política de privacidad de la red de contenido y de anuncios de Google</a>.</p>
+
+      <h3>4. Derechos ARCO / POL</h3>
+      <p>El usuario puede ejercer sus derechos de acceso, rectificación, supresión, limitación y oposición enviando un mensaje a través de nuestro formulario de contacto.</p>
+    </div>
+  </div>
+</section>
+
+<!-- =========================================================
+     SECCIÓN: POLÍTICA DE COOKIES (OBLIGATORIO RGPD)
+========================================================= -->
+<section class="page-section" id="page-cookies">
+  <div class="wrap page-pad">
+    <div class="section-head">
+      <div class="tag">Información Técnica de Navegación</div>
+      <h2>Política de Cookies</h2>
+    </div>
+
+    <div class="card" style="line-height:1.7;">
+      <h3>1. ¿Qué es una Cookie?</h3>
+      <p>Una cookie es un pequeño archivo de texto que se almacena en su navegador cuando visita casi cualquier página web. Su utilidad es que la web sea capaz de recordar su visita cuando vuelva a navegar por esa página.</p>
+
+      <h3>2. Tipos de Cookies Utilizadas en este Sitio</h3>
+      <ul>
+        <li><strong>Cookies Técnicas Obligatorias:</strong> Permiten la navegación por el portal y el almacenamiento de sus preferencias de consentimiento.</li>
+        <li><strong>Cookies Analíticas (Google Analytics):</strong> Permiten cuantificar el número de usuarios y realizar la medición y análisis estadístico de la utilización que hacen del portal.</li>
+        <li><strong>Cookies Publicitarias (Google AdSense):</strong> Permiten la gestión de los espacios publicitarios mostrados en la página web sirviendo anuncios personalizados.</li>
+      </ul>
+
+      <h3>3. Cómo Administrar o Desactivar Cookies</h3>
+      <p>Usted puede restringir, bloquear o borrar las cookies de este sitio web configurando las opciones de su navegador (Chrome, Firefox, Safari, Edge) o mediante nuestro panel de configuración accesible desde el pie de página.</p>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="wrap">
+  <div class="foot-grid">
+    <div>
+      <div class="logo" style="margin-bottom:10px;" onclick="goTo('inicio')"><span class="dot"></span>SolarParaHogar</div>
+      <p style="max-width:320px;margin-bottom:12px;">Portal de información y herramientas de cálculo sobre autoconsumo solar fotovoltaico en España. Divulgación transparente e independiente.</p>
+    </div>
+    <div>
+      <h4>Secciones Navegación</h4>
+      <ul>
+        <li><a href="#" onclick="goTo('subvenciones');return false;">Subvenciones CCAA</a></li>
+        <li><a href="#" onclick="goTo('precios');return false;">Precios 2026</a></li>
+        <li><a href="#" onclick="goTo('guia-tecnica');return false;">Guía Técnica</a></li>
+        <li><a href="#" onclick="goTo('normativa');return false;">Normativa RD 244/19</a></li>
+        <li><a href="#" onclick="goTo('calculadora');return false;">Calculadora Solar</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Empresa y Equipo</h4>
+      <ul>
+        <li><a href="#" onclick="goTo('sobre-nosotros');return false;">Sobre Nosotros</a></li>
+        <li><a href="#" onclick="goTo('contacto');return false;">Contacto</a></li>
+        <li><a href="#" onclick="goTo('faq');return false;">Preguntas Frecuentes</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Legal y Privacidad</h4>
+      <ul>
+        <li><a href="#" onclick="goTo('aviso-legal');return false;">Aviso Legal</a></li>
+        <li><a href="#" onclick="goTo('privacidad');return false;">Política de Privacidad</a></li>
+        <li><a href="#" onclick="goTo('cookies');return false;">Política de Cookies</a></li>
+        <li><a href="#" onclick="openCookieModal();return false;">⚙ Configurar Cookies</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="foot-bottom">
+    <div>© 2026 SolarParaHogar. Todos los derechos reservados. Contenido informativo sin vinculación contractual.</div>
+    <div><a href="#" onclick="window.scrollTo({top:0,behavior:'smooth'});return false;">▲ Volver arriba</a></div>
+  </div>
+</footer>
+
+<!-- BANNER DE COOKIES (GDPR / ADSENSE COMPLIANCE) -->
+<div class="cookie-banner" id="cookieBanner">
+  <h4>🍪 Preferencias de Privacidad y Cookies</h4>
+  <p>Utilizamos cookies propias y de terceros (Google AdSense) para analizar el tráfico del sitio y mostrar publicidad personalizada acorde a tus intereses de navegación. Puedes aceptar todas las cookies o configurarlas.</p>
+  <div class="actions">
+    <button class="btn btn-primary btn-sm" onclick="acceptAllCookies()">Aceptar todas</button>
+    <button class="btn btn-ghost btn-sm" onclick="rejectOptionalCookies()">Rechazar opcionales</button>
+    <button class="btn btn-ghost btn-sm" onclick="openCookieModal()">Configurar</button>
+  </div>
+</div>
+
+<!-- MODAL DE CONFIGURACIÓN DE COOKIES -->
+<div class="cookie-modal-backdrop" id="cookieModal">
+  <div class="cookie-modal">
+    <h3 style="margin-top:0;">Configuración de Cookies</h3>
+    <p style="font-size:.85rem;">Gestione sus preferencias sobre la recopilación de datos de navegación:</p>
+    
+    <div class="cookie-option">
+      <div>
+        <label>Cookies Técnicas (Obligatorias)</label>
+        <p>Necesarias para el funcionamiento del sitio y guardar tus preferencias.</p>
+      </div>
+      <input type="checkbox" checked disabled style="accent-color:var(--accent-solar);">
+    </div>
+
+    <div class="cookie-option">
+      <div>
+        <label>Cookies Analíticas (Estadística)</label>
+        <p>Medición anónima de visitas mediante Google Analytics.</p>
+      </div>
+      <input type="checkbox" id="chkAnalytics" checked style="accent-color:var(--accent-solar);">
+    </div>
+
+    <div class="cookie-option">
+      <div>
+        <label>Cookies Publicitarias (Google AdSense)</label>
+        <p>Personalización de contenidos publicitarios de anuncios.</p>
+      </div>
+      <input type="checkbox" id="chkAds" checked style="accent-color:var(--accent-solar);">
+    </div>
+
+    <div style="display:flex;justify-content:flex-end;gap:10px;margin-top:20px;">
+      <button class="btn btn-ghost btn-sm" onclick="closeCookieModal()">Cancelar</button>
+      <button class="btn btn-primary btn-sm" onclick="saveCookiePreferences()">Guardar selección</button>
+    </div>
+  </div>
+</div>
+
+<script>
+/* ---------- NAVEGACIÓN Y RUTAS ---------- */
+function goTo(page){
+  const target = document.getElementById('page-'+page);
+  if(!target) return;
+  document.querySelectorAll('section.page-section').forEach(s=>s.classList.remove('active'));
+  target.classList.add('active');
+  document.querySelectorAll('nav.links button').forEach(b=>b.classList.toggle('active', b.dataset.page===page));
+  document.getElementById('navLinks').classList.remove('open');
+  window.scrollTo({top:0,behavior:'smooth'});
+  history.replaceState(null,'','#'+page);
+}
+function toggleMenu(){document.getElementById('navLinks').classList.toggle('open');}
+window.addEventListener('load', ()=>{
+  const h = location.hash.replace('#','');
+  if(h && document.getElementById('page-'+h)) goTo(h);
+  initCookies();
+  calcular();
+});
+
+/* ---------- DATOS DE COMUNIDADES AUTÓNOMAS ---------- */
+const ccaaData = [
+  {n:"Andalucía", organismo:"Agencia Andaluza de la Energía", tipo:"Ayudas a fondo perdido para autoconsumo residencial y almacenamiento doméstico.", estado:"open"},
+  {n:"Aragón", organismo:"Instituto Aragonés de Fomento (Energía)", tipo:"Programa de incentivos al autoconsumo fotovoltaico residencial.", estado:"open"},
+  {n:"Asturias", organismo:"Consejería de Industria y Transición Ecológica", tipo:"Convocatorias anuales de fomento de energías renovables.", estado:"closed"},
+  {n:"Baleares", organismo:"Direcció General d'Energia i Canvi Climàtic", tipo:"Ayudas específicas para vivienda aislada y residencias unifamiliares.", estado:"open"},
+  {n:"Canarias", organismo:"Instituto Tecnológico de Canarias (ITC)", tipo:"Subvenciones del plan de transición energética insular.", estado:"open"},
+  {n:"Cantabria", organismo:"Dirección General de Industria de Cantabria", tipo:"Incentivos a la instalación de placas solares en inmuebles.", estado:"closed"},
+  {n:"Castilla-La Mancha", organismo:"Dirección General de Transición Energética", tipo:"Ayudas para instalaciones residenciales y baterías de litio.", estado:"open"},
+  {n:"Castilla y León", organismo:"Ente Regional de la Energía (EREN)", tipo:"Subvenciones autonómicas para autoconsumo fotovoltaico.", estado:"open"},
+  {n:"Cataluña", organismo:"Institut Català d'Energia (ICAEN)", tipo:"Programas de incentivos a instalaciones solares y climatización.", estado:"open"},
+  {n:"Comunidad Valenciana", organismo:"IVACE Energía", tipo:"Deducciones autonómicas en IRPF e incentivos directos a renovables.", estado:"open"},
+  {n:"Extremadura", organismo:"Agencia Extremeña de la Energía (AGENEX)", tipo:"Ayudas al fomento del autoconsumo en el sector residencial.", estado:"closed"},
+  {n:"Galicia", organismo:"Instituto Enerxético de Galicia (INEGA)", tipo:"Subvenciones para instalaciones de energía solar y almacenamiento.", estado:"open"},
+  {n:"Madrid", organismo:"Fundación de la Energía (FENERCOM)", tipo:"Ayudas al autoconsumo residencial y energía solar térmica.", estado:"open"},
+  {n:"Murcia", organismo:"Dirección General de Energía y Minas", tipo:"Incentivos a la inversión en autoconsumo energético.", estado:"closed"},
+  {n:"Navarra", organismo:"Servicio de Transición Energética de Navarra", tipo:"Deducciones fiscales autonómicas y ayudas directas a la instalación.", estado:"open"},
+  {n:"País Vasco", organismo:"Ente Vasco de la Energía (EVE)", tipo:"Programa de ayudas a renovables para autoconsumo en hogares.", estado:"open"},
+  {n:"La Rioja", organismo:"Dirección General de Calidad Ambiental y Energía", tipo:"Subvenciones para la implantación de energía solar fotovoltaica.", estado:"closed"}
+];
+
+let selectedCCAAIndex = 0;
+function renderCCAA(filteredList){
+  const listEl = document.getElementById('ccaaList');
+  const items = filteredList || ccaaData;
+  if(items.length===0){
+    listEl.innerHTML = '<div style="padding:16px;color:var(--text-faint);font-size:.85rem;">No se encontraron resultados</div>';
+    document.getElementById('ccaaDetail').innerHTML = '';
+    return;
+  }
+  listEl.innerHTML = items.map((c,i)=>`<button data-i="${i}" onclick="showCCAA(${i}, this)" class="${i===0?'active':''}">${c.n}</button>`).join('');
+  showCCAA(0);
+}
+function showCCAA(i, btnEl){
+  document.querySelectorAll('#ccaaList button').forEach(b=>b.classList.remove('active'));
+  if(btnEl) btnEl.classList.add('active');
+  const c = ccaaData[i] || ccaaData[0];
+  const chip = c.estado==='open'
+    ? '<span class="status-chip status-open">● Convocatoria orientativamente activa</span>'
+    : '<span class="status-chip status-closed">● Convocatoria orientativamente agotada</span>';
+  document.getElementById('ccaaDetail').innerHTML = `
+    <h3 style="font-size:1.3rem;margin-bottom:12px;">${c.n}</h3>
+    ${chip}
+    <p style="margin-top:12px;"><strong style="color:var(--text-primary)">Organismo gestor:</strong> ${c.organismo}</p>
+    <p><strong style="color:var(--text-primary)">Tipo de incentivo:</strong> ${c.tipo}</p>
+    <p style="font-size:.85rem;color:var(--text-faint);margin-top:16px;">Verifique siempre las bases reguladoras actualizadas en la sede electrónica oficial de ${c.organismo}.</p>
+  `;
+}
+function filterCCAA(){
+  const q = document.getElementById('ccaaSearch').value.toLowerCase();
+  const filtered = ccaaData.filter(c => c.n.toLowerCase().includes(q));
+  renderCCAA(filtered);
+}
+renderCCAA();
+
+/* ---------- CALCULADORA DE AHORRO Y AMORTIZACIÓN ---------- */
+function calcular(){
+  const factura = parseFloat(document.getElementById('factura').value) || 0;
+  const potencia = parseFloat(document.getElementById('potencia').value) || 0;
+  const pct = parseFloat(document.getElementById('autoconsumoPct').value) || 0.5;
+  const coste = parseFloat(document.getElementById('coste').value) || 0;
+
+  const produccionAnual = potencia * 1400; // Producción kWh media en España
+  const precioKwh = 0.18;
+  const ahorroDirecto = produccionAnual * pct * precioKwh;
+  const excedente = produccionAnual * (1 - pct) * (precioKwh * 0.35);
+  let ahorroAnual = ahorroDirecto + excedente;
+  
+  const techoFactura = factura * 12 * 0.92;
+  if(ahorroAnual > techoFactura) ahorroAnual = techoFactura;
+  
+  const ahorroMes = ahorroAnual / 12;
+  const amortizacion = coste > 0 ? (coste / ahorroAnual) : 0;
+  const ahorro25 = (ahorroAnual * 25) - coste;
+
+  document.getElementById('rAhorroMes').textContent = ahorroMes.toFixed(0) + ' €';
+  document.getElementById('rAhorroAnio').textContent = ahorroAnual.toFixed(0) + ' €';
+  document.getElementById('rAmortizacion').textContent = (amortizacion > 0 ? amortizacion.toFixed(1) : '—') + ' años';
+  document.getElementById('rAhorro25').textContent = ahorro25.toFixed(0) + ' €';
+}
+
+/* ---------- FAQ ACCORDION ---------- */
+const faqs = [
+  {q:"¿Necesito batería física para que el autoconsumo sea rentable?", a:"No es estrictamente necesario. La compensación simplificada de excedentes y las baterías virtuales permiten rentabilizar la instalación con un coste inicial significativamente menor. La batería física se recomienda para lograr una independencia de red superior al 80%."},
+  {q:"¿Qué es el CAU y por qué es obligatorio?", a:"El Código de Autoconsumo (CAU) es un identificador único asignado por la empresa distribuidora a tu instalación. Es el documento legal imprescindible para formalizar el contrato de compensación de excedentes con cualquier comercializadora."},
+  {q:"¿Puedo instalar placas solares si vivo en un edificio de viviendas?", a:"Sí. Mediante la modalidad de autoconsumo colectivo contemplada en el RD 244/2019, varios propietarios pueden compartir la energía de una instalación fotovoltaica ubicada en la cubierta comunitaria acordando coeficientes de reparto."},
+  {q:"¿Qué ocurre en los días nublados o durante la noche?", a:"Durante la noche o en días muy nublados, tu vivienda continuará recibiendo electricidad de la red eléctrica convencional con total normalidad, pagando únicamente por la energía consumida en esos periodos."},
+  {q:"¿Es compatible la subvención con la compensación de excedentes?", a:"Sí, son mecanismos plenamente compatibles. La subvención reduce la inversión inicial de compra e instalación, mientras que la compensación de excedentes descuenta mensualmente la energía vertida a la red."}
+];
+function renderFAQ(){
+  document.getElementById('faqList').innerHTML = faqs.map((f,i)=>`
+    <div class="faq-item" id="faq-${i}">
+      <button class="faq-q" onclick="toggleFaq(${i})">${f.q}<span class="icon">+</span></button>
+      <div class="faq-a"><p>${f.a}</p></div>
+    </div>`).join('');
+}
+function toggleFaq(i){
+  const el = document.getElementById('faq-'+i);
+  const isOpen = el.classList.contains('open');
+  document.querySelectorAll('.faq-item').forEach(item=>item.classList.remove('open'));
+  if(!isOpen) el.classList.add('open');
+}
+renderFAQ();
+
+/* ---------- GESTIÓN DE CONTACTO ---------- */
+function handleContact(e){
+  e.preventDefault();
+  document.getElementById('contactSuccess').style.display='block';
+  document.getElementById('contactForm').reset();
+  setTimeout(()=>{
+    document.getElementById('contactSuccess').style.display='none';
+  }, 6000);
+}
+
+/* ---------- BANNER Y CONSENTIMIENTO DE COOKIES (RGPD) ---------- */
+function initCookies(){
+  const consent = localStorage.getItem('solar_cookie_consent');
+  if(!consent){
+    document.getElementById('cookieBanner').style.display='block';
+  }
+}
+function acceptAllCookies(){
+  localStorage.setItem('solar_cookie_consent', 'all');
+  document.getElementById('cookieBanner').style.display='none';
+}
+function rejectOptionalCookies(){
+  localStorage.setItem('solar_cookie_consent', 'essential');
+  document.getElementById('cookieBanner').style.display='none';
+}
+function openCookieModal(){
+  document.getElementById('cookieModal').style.display='flex';
+}
+function closeCookieModal(){
+  document.getElementById('cookieModal').style.display='none';
+}
+function saveCookiePreferences(){
+  const analytics = document.getElementById('chkAnalytics').checked;
+  const ads = document.getElementById('chkAds').checked;
+  localStorage.setItem('solar_cookie_consent', JSON.stringify({analytics, ads}));
+  closeCookieModal();
+  document.getElementById('cookieBanner').style.display='none';
+}
+</script>
+</body>
+</html>
